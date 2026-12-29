@@ -2,14 +2,15 @@
 
 Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels built in Quickshell.
 
-![Desktop](screenshots/desktop.png)
-
-![Terminal](screenshots/terminal.png)
+![Terminal with system info and the spinning donut](screenshots/terminal.png)
 
 | | |
 |---|---|
 | ![App launcher](screenshots/launcher.png) | ![On-screen keyboard and calculator](screenshots/keyboard.png) |
+| ![Calendar](screenshots/clock.png) | ![System monitor](screenshots/monitor.png) |
 | ![Battery panel](screenshots/battery.png) | |
+
+These are from my own desktop. The download differs in three things: its own wallpaper, the Arch logo instead of the can in the terminal, and standard app icons.
 
 ## What is in it
 
@@ -78,6 +79,7 @@ To use it, download it from that page and save it as `~/Pictures/Wallpapers/crim
 
 - Pointer: [Bibata](https://github.com/ful1e5/Bibata_Cursor) by ful1e5, recolored, GPL-3.0
 - Folder icons: [Adwaita](https://gitlab.gnome.org/GNOME/adwaita-icon-theme) by the GNOME Project, recolored, CC BY-SA 3.0
+- Can photo in the screenshots: [TurnOnTheNight on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monster_Energy_Zero_Ultra_(China_Version)_330ml_20260628130320.jpg), CC0
 - Built with help from Claude
 
 Everything else, the wallpaper included, is under the MIT license.
