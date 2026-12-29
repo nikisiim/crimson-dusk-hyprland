@@ -1,0 +1,114 @@
+/* Crimson Dusk colors and a slimmer top. Delete the chrome folder link in the profile to undo. */
+:root {
+  --lwt-accent-color: #12141f !important;
+  --lwt-accent-color-inactive: #12141f !important;
+  --lwt-text-color: #ddd6bb !important;
+  --lwt-additional-images: none !important;
+  --toolbox-bgcolor: #12141f !important;
+  --toolbox-bgcolor-inactive: #12141f !important;
+  --toolbox-textcolor: #ddd6bb !important;
+  --toolbar-bgcolor: #12141f !important;
+  --toolbar-color: #ddd6bb !important;
+  --toolbar-field-background-color: #2b3a47 !important;
+  --toolbar-field-focus-background-color: #2b3a47 !important;
+  --toolbar-field-color: #ddd6bb !important;
+  --toolbar-field-focus-color: #ddd6bb !important;
+  --toolbar-field-focus-border-color: #c0101f !important;
+  --tab-selected-bgcolor: #c0101f !important;
+  --tab-selected-textcolor: #ddd6bb !important;
+  --tab-border-radius: 10px !important;
+  --arrowpanel-background: #1b1f2c !important;
+  --arrowpanel-color: #ddd6bb !important;
+  --arrowpanel-border-color: #2b3a47 !important;
+  --urlbarView-highlight-background: #c0101f !important;
+  --urlbarView-highlight-color: #ddd6bb !important;
+  --toolbarbutton-icon-fill: #ddd6bb !important;
+  --chrome-content-separator-color: #2b3a47 !important;
+}
+
+/* No theme pictures, one flat navy bar. */
+#navigator-toolbox, #titlebar, #TabsToolbar, #nav-bar, #PersonalToolbar, body {
+  background-image: none !important;
+}
+#navigator-toolbox { background-color: #12141f !important; border-bottom: none !important; }
+#nav-bar, #PersonalToolbar, #TabsToolbar { background-color: #12141f !important; color: #ddd6bb !important; }
+.tab-background[selected], .tab-background[multiselected] {
+  background: #c0101f !important;
+  outline: none !important;
+}
+.tab-background { border-radius: 10px !important; }
+.urlbar-background, #urlbar-background, .urlbarView { border-radius: 10px !important; }
+.urlbar-background, #urlbar-background { background-color: #2b3a47 !important; }
+
+/* Fewer buttons. Extension buttons stay. */
+#firefox-view-button, #alltabs-button, .titlebar-spacer,
+#nav-bar toolbarspring { display: none !important; }
+
+/* Firefox's side bar: bigger, and navy and cream like the rest (the theme under it would tint it). */
+:root {
+  --sidebar-background-color: #12141f !important;
+  --sidebar-text-color: #ddd6bb !important;
+  --lwt-toolbarbutton-icon-fill: #ddd6bb !important;
+  --lwt-toolbar-field-color: #ddd6bb !important;
+  --lwt-toolbar-field-border-color: #2b3a47 !important;
+}
+#sidebar-container, #sidebar-container > sidebar-main {
+  background: #12141f !important;
+  color: #ddd6bb !important;
+  --sidebar-launcher-button-size: 40px !important;    /* about a third bigger than the compact size */
+  --icon-size-small: 22px !important;
+  --toolbarbutton-icon-fill: #ddd6bb;
+  --icon-color: #ddd6bb;
+  --button-text-color-ghost: #ddd6bb;
+}
+.urlbar, .urlbar-input { color: #ddd6bb !important; }
+.searchmode-switcher, .urlbar-page-action { fill: #ddd6bb !important; color: #ddd6bb !important; }
+
+/* The fox on Firefox's own tabs in cream; red would vanish on the red tab. Website icons keep their colors. */
+.tab-icon-image[src^="chrome://branding/"] { filter: grayscale(1) brightness(1.15) sepia(0.45) !important; }
+
+/* The accent colours of a theme underneath, by Firefox's current names for them. */
+:root {
+  --lwt-text-color: #ddd6bb !important;
+  --lwt-tab-line-color: transparent !important;
+  --tab-icon-fill-loading: #ddd6bb !important;
+  --tab-text-color-selected: #ddd6bb !important;
+  --tab-background-color-selected: #c0101f !important;
+  --tabs-navbar-separator-color: #2b3a47 !important;
+  --toolbarseparator-color: #2b3a47 !important;
+  --chrome-content-separator-color: #2b3a47 !important;
+  --toolbar-background-color: #12141f !important;
+  --toolbar-text-color: #ddd6bb !important;
+  --toolbar-field-background-color: #2b3a47 !important;
+  --toolbar-field-background-color-focus: #2b3a47 !important;
+  --toolbar-field-text-color: #ddd6bb !important;
+  --toolbar-field-text-color-focus: #ddd6bb !important;
+  --toolbar-field-border-color: #2b3a47 !important;
+  --toolbar-field-border-color-focus: #c0101f !important;
+  --lwt-toolbar-field-highlight: #c0101f !important;
+  --panel-background-color: #1b1f2c !important;
+  --panel-text-color: #ddd6bb !important;
+  --panel-border-color: #2b3a47 !important;
+  --urlbarview-background-color-selected: #c0101f !important;
+  --urlbarview-text-color-selected: #ddd6bb !important;
+  --sidebar-background-color: #12141f !important;
+  --sidebar-text-color: #ddd6bb !important;
+  --sidebar-border-color: #2b3a47 !important;
+  --focus-outline-color: #c0101f !important;
+}
+.tabbrowser-tab, .tab-label, .tab-close-button { color: #ddd6bb !important; }
+/* Address bar outline: red instead of the theme's orange or Firefox's blue. */
+.urlbar:is([focused], [open]) > .urlbar-background, #urlbar[focused] > #urlbar-background { border-color: #c0101f !important; outline-color: #c0101f !important; }
+
+/* The search engine's icon in the address bar: white stays cream, its colors turn the logo red. */
+.searchmode-switcher, .searchmode-switcher-installed { --engine-filter: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><filter id='e' color-interpolation-filters='sRGB'><feColorMatrix values='.21 .72 .07 0 0  .21 .72 .07 0 0  .21 .72 .07 0 0  0 0 0 1 0'/><feComponentTransfer><feFuncR type='table' tableValues='.57 .57 .57 .57 .57 .57 .57 .57 .66 .80 .87'/><feFuncG type='table' tableValues='.05 .05 .05 .05 .05 .05 .05 .05 .30 .68 .84'/><feFuncB type='table' tableValues='.14 .14 .14 .14 .14 .14 .14 .14 .33 .61 .73'/></feComponentTransfer></filter></svg>#e"); }
+img[role="presentation"] { filter: var(--engine-filter, none) !important; object-position: var(--engine-pos, 50% 50%) !important; background: var(--engine-img, none) center / contain no-repeat; }
+/* The same colors for the engines in the drop-down. The rows are sealed, so: hide their own icon, and draw it
+   again on a separate layer that can be filtered. Only engine rows set these variables. */
+.searchmode-switcher-installed { --icon-size: 0px !important; --panel-item-button-padding-inline-start: calc(var(--panel-menuitem-padding-inline) + 16px) !important; --engine-content: ""; }
+button::before {
+  content: var(--engine-content, none); position: absolute; width: 18px; height: 18px; top: calc(50% - 9px); margin-inline-start: -1px; border-radius: 50%;
+  inset-inline-start: var(--panel-menuitem-padding-inline, 16px);
+  background: var(--icon-url) center / var(--logo-size, 100%) no-repeat var(--logo-bg, #fff);
+  filter: var(--logo-pre, ) var(--engine-filter, none);
+}

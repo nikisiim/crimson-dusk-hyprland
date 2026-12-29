@@ -1,0 +1,8 @@
+# Waves in the crimson-dusk colors: cream at the bottom, red at the top.
+[color]
+gradient = 1
+gradient_color_1 = '#ddd6bb'
+gradient_color_2 = '#c0101f'
+
+[smoothing]
+monstercat = 1

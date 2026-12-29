@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Keyboard
+Exec=qs ipc call keyboard toggle
+Icon=input-keyboard
+Categories=Utility;

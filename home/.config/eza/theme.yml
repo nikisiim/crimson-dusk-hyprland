@@ -1,0 +1,32 @@
+# crimson-dusk palette
+filekinds:
+  normal: {foreground: "#ddd6bb"}
+  directory: {foreground: "#e0454f", is_bold: true}
+  symlink: {foreground: "#a9bcc8"}
+  mount_point: {foreground: "#e0454f", is_bold: true, is_underline: true}
+  executable: {foreground: "#d98a8f"}
+perms:
+  user_read: {foreground: "#ddd6bb"}
+  user_write: {foreground: "#e0454f"}
+  user_execute_file: {foreground: "#d98a8f"}
+  user_execute_other: {foreground: "#d98a8f"}
+  group_read: {foreground: "#7c8a8c"}
+  group_write: {foreground: "#7c8a8c"}
+  group_execute: {foreground: "#7c8a8c"}
+  other_read: {foreground: "#51636a"}
+  other_write: {foreground: "#51636a"}
+  other_execute: {foreground: "#51636a"}
+size:
+  number_byte: {foreground: "#a9bcc8"}
+  number_kilo: {foreground: "#a9bcc8"}
+  number_mega: {foreground: "#a9bcc8"}
+  number_giga: {foreground: "#a9bcc8"}
+  unit_byte: {foreground: "#7c8a8c"}
+  unit_kilo: {foreground: "#7c8a8c"}
+  unit_mega: {foreground: "#7c8a8c"}
+  unit_giga: {foreground: "#7c8a8c"}
+users:
+  user_you: {foreground: "#ddd6bb"}
+  group_yours: {foreground: "#ddd6bb"}
+date: {foreground: "#7c8a8c"}
+punctuation: {foreground: "#51636a"}

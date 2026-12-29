@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="96" height="96">
+  <!-- nearly empty battery, for the battery warnings -->
+  <path fill="#ddd6bb" fill-rule="evenodd" d="M9 1h6v2.5h2A2 2 0 0 1 19 5.5v15a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 20.500v-15a2 2 0 0 1 2-2h2zM7.5 6v14.500h9V6zM9 16h6v3H9z"/>
+</svg>

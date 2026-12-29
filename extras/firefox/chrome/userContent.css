@@ -1,0 +1,72 @@
+/* New tab page: the wallpaper behind the search box. */
+@-moz-document url("about:newtab"), url("about:home") {
+  body {
+    background: #ddd6bb url("wallpaper.jpg") center / cover no-repeat fixed !important;
+  }
+}
+/* The names under the shortcuts, readable on the light wallpaper. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .top-site-outer .title { background: #12141f !important; color: #ddd6bb !important; border-radius: 6px; padding: 1px 6px; }
+}
+/* The logo in cream like the desktop's app logos. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .logo-and-wordmark .logo { filter: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><filter id='r' color-interpolation-filters='sRGB'><feColorMatrix values='.106 .358 .036 0 .29  .053 .179 .018 0 -.07  .053 .179 .018 0 0  0 0 0 1 0'/></filter></svg>#r") !important; }
+  .logo-and-wordmark .wordmark { filter: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><filter id='w' color-interpolation-filters='sRGB'><feColorMatrix values='0 0 0 0 .573  0 0 0 0 .055  0 0 0 0 .137  0 0 0 1 0'/></filter></svg>#w") !important; }
+}
+/* "Sponsored" under the shortcuts. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .top-site-outer .title * { color: #ddd6bb !important; }
+}
+/* Only the logo in the middle of the new tab page, no search box. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .search-wrapper > :not(.logo-and-wordmark) { display: none !important; }
+}
+/* Logo and name in the top left, on the wallpaper's cream side. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .logo-and-wordmark { position: fixed !important; top: 24px !important; left: 32px !important; margin: 0 !important; z-index: 1; zoom: 0.6; }
+}
+/* The "customize" pen in the bottom corner, the logo red instead of purple. */
+@-moz-document url("about:newtab"), url("about:home") {
+  .personalizeButtonWrapper, .personalizeButtonWrapper > moz-button, .personalize-button {
+    --button-background-color: #920e23 !important; --button-background-color-hover: #c0101f !important; --button-background-color-active: #c0101f !important;
+    --button-text-color: #ddd6bb !important; --button-text-color-hover: #ddd6bb !important;
+    --button-background-color-primary: #920e23 !important; --button-background-color-primary-hover: #c0101f !important; --button-background-color-primary-active: #c0101f !important;
+    --button-text-color-primary: #ddd6bb !important; --button-text-color-primary-hover: #ddd6bb !important;
+  }
+}
+/* Google's results page in navy, cream and red. shortcut: relies on Google's internal names,
+   so parts can turn grey again when Google changes its page. */
+@-moz-document regexp("https://www\\.google\\.(com|it)/search.*") {
+  :root {
+    --cIehld: #12141f !important; --PBxOKe: #12141f !important; --xhUGwc: #12141f !important; --CwQ7J: #12141f !important; --EpFNW: #12141f !important; --ZXiaGf: #12141f !important;
+    --XKMDxc: #1b1f2c !important; --MV2sG: #1b1f2c !important; --Ijc2tf: #1b1f2c !important; --TSWZIb: #1b1f2c !important; --YaIeMb: #1b1f2c !important; --DEeStf: #1b1f2c !important;
+    --m3c5: #1b1f2c !important; --m3c6: #1b1f2c !important; --ghost-card-background: #1b1f2c !important;
+    --aYn2S: #2b3a47 !important; --BRLwE: #2b3a47 !important; --Zia6nf: #2b3a47 !important; --m3c7: #2b3a47 !important; --m3c22: #2b3a47 !important; --mXZkqc: #2b3a47 !important; --gS5jXb: #2b3a47 !important;
+    --Pa8Wlb: #c0101f !important; --izGsqb: #c0101f !important; --jwFC2e: #920e23 !important; --KIZPne: #920e23 !important;
+    --JKqx2: #e5646e !important; --TyVYld: #e5646e !important; --fuvksc: #e5646e !important; --Nsm0ce: #e5646e !important; --Ehh4mf: #e5646e !important; --ngPXTb: #e5646e !important;
+    --p9J9c: #e5646e !important; --TMYS9: #e5646e !important; --lv6yU: #e5646e !important; --rrJJUc: #e5646e !important;
+  }
+  body, #main, #cnt, .sfbg, #appbar, #hdtb { background-color: #12141f !important; color: #ddd6bb !important; }
+  h1, h2, h3, li, strong, em, textarea, [role="heading"] { color: #ddd6bb !important; }
+  a h3 { color: #e5646e !important; }
+  a:visited h3, #rso a:visited, #botstuff a:visited, h3 a:visited, h3 a:visited *, a:visited [role="heading"] { color: #e5646e !important; }
+  mark, ::selection { background-color: #920e23 !important; color: #ddd6bb !important; }
+  /* only the rounded boxes: colouring the square parts inside them hides the round ends */
+  .RNNXgb, .G8GJkb, .N4Jf1d, .niO4u { background-color: #2b3a47 !important; }
+  .Lrx7Fc, .ZOyvub, .lE72Gc, .Casj2d, #fbar { background-color: #1b1f2c !important; }
+  .Zze5V { background-image: linear-gradient(transparent, #12141f 30px) !important; }
+  /* the O and arrows under the results: their blue turns red, white stays white */
+  .D2pCqd { filter: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'><filter id='r' color-interpolation-filters='sRGB'><feColorMatrix values='.62 0 .38 0 0  1.74 1 -1.74 0 0  2.2 0 -1.2 0 0  0 0 0 1 0'/></filter></svg>#r") !important; }
+}
+/* The other search engines and Wikipedia: one shared style instead of each site's internal names.
+   :not(#_) only raises the priority. shortcut: flattens every box to the page color; give a site its own block if one needs more. */
+@-moz-document regexp("https://www\\.bing\\.com/search.*"), regexp("https://[a-z-]+\\.wikipedia\\.org/.*"), domain("duckduckgo.com"), domain("ecosia.org"), domain("qwant.com"), domain("perplexity.ai") {
+  html, body { background: #12141f !important; }
+  body *:not(img):not(svg):not(svg *):not(video):not(canvas):not([class*="icon"]):not(mark) { background-color: transparent !important; border-color: #2b3a47 !important; color: #ddd6bb !important; }
+  html body a:not(#_), html body a:not(#_) *:not([class*="icon"]):not(svg *) { color: #e5646e !important; }
+  html body :is(input, textarea, form[role="search"]):not(#_) { background-color: #2b3a47 !important; }
+  html body :is([role="menu"], [role="listbox"], [role="dialog"], [class*="dropdown"], [class*="popup"], [class*="modal"], [id*="banner"], [id*="consent"], [class*="cookie"], header, .sticky):not(#_) { background-color: #1b1f2c !important; }
+}
+@-moz-document regexp("https://[a-z-]+\\.wikipedia\\.org/.*") {
+  .mw-logo-wordmark, .mw-logo-tagline { filter: invert(0.85) sepia(0.2) !important; }
+}

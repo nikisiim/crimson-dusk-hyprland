@@ -1,0 +1,17 @@
+# crimson-dusk palette
+background = 12141f
+foreground = ddd6bb
+cursor-color = c0101f
+palette = 1=#c0101f
+selection-background = #c0101f
+selection-foreground = #ddd6bb
+
+# fish only inside Ghostty; the login shell stays bash
+command = /usr/bin/fish
+
+# Only the background is see-through; text and pictures stay solid
+background-opacity = 0.85
+background-blur = true
+
+# No left margin, so the prompt bar starts at the border
+window-padding-x = 0,2
