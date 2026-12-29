@@ -2,15 +2,16 @@
 
 Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels built in Quickshell.
 
-![Terminal with system info and the spinning donut](screenshots/terminal.png)
+![Floating windows: system info, clock and music waves](screenshots/floating.png)
+
+![Tiled windows: system info, music waves and btop](screenshots/tiled.png)
 
 | | |
 |---|---|
-| ![App launcher](screenshots/launcher.png) | ![On-screen keyboard and calculator](screenshots/keyboard.png) |
-| ![Calendar](screenshots/clock.png) | ![System monitor](screenshots/monitor.png) |
-| ![Battery panel](screenshots/battery.png) | |
+| ![File manager](screenshots/files.png) | ![Calendar](screenshots/calendar.png) |
+| ![App launcher](screenshots/launcher.png) | ![On-screen keyboard](screenshots/keyboard.png) |
 
-These are from my own desktop. The download differs in three things: its own wallpaper, the Arch logo instead of the can in the terminal, and standard app icons.
+These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, and standard app icons. The clock is `tty-clock`, from the AUR.
 
 ## What is in it
 
