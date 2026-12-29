@@ -48,7 +48,7 @@ To go back, copy the files from the backup folder over your home folder.
 
 ## The wallpaper I use
 
-The sun and hills in this repository are the default. On my own desktop I use [this one from Wallhaven](https://wallhaven.cc/w/8xjpqo), which the colors come from. It is not included because I do not know the artist; if you do, please open an issue so I can credit them.
+The sun and hills in this repository are the default. On my own desktop I use [this one from Wallhaven](https://wallhaven.cc/w/8xjpqo), which the colors come from. It is not included because it is licensed poster art for *The Lord of the Rings: The Return of the King*, and the rights belong to its owners.
 
 To use it, download it from that page and save it as `~/Pictures/Wallpapers/crimson-dusk.jpg`, then log in again. The desktop and the lock screen both use that file.
 
