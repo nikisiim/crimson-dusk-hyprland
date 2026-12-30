@@ -37,7 +37,7 @@ Firefox, VS Code and Spotify are not installed by `install.sh`.
 ## What is in it
 
 - **Side bar and panels** (Quickshell): app launcher, Wi-Fi, Bluetooth, volume, battery, power, calendar, system monitor, Spotify player, notifications with a history that survives a restart
-- **On-screen keyboard** you can drag, Italian and Russian, with an emoji page and search
+- **On-screen keyboard** you can drag, in English, with an emoji page and search
 - **Floating windows** you can resize from any edge, one direction at a time
 - **Battery steps**: the screen dims at 25%, power saver at 10%, a last warning at 5%
 - **Lock screen, terminal and prompt, file manager, pointer** in the same colors

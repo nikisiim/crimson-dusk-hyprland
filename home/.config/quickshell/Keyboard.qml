@@ -1,4 +1,4 @@
-// Floating on-screen keyboard (Italian or Russian, and emoji). Drag it by its title. Keys are typed with wtype.
+// Floating on-screen keyboard (English and emoji). Drag it by its title. Keys are typed with wtype.
 import QtQuick
 import QtQuick.Effects
 import Quickshell
@@ -20,7 +20,7 @@ PanelWindow {
     property bool alt: false      // for one key
 
     // A key is "normal shifted" or a named key.
-    property string lang: "IT"
+    property string lang: "EN"
     property bool open: false
     // 0 is below the screen, 1 in place. The calculator's curves (hyprland.lua, specialWorkspace).
     property real shown: 0
@@ -103,18 +103,12 @@ PanelWindow {
         Text { anchors.centerIn: parent; text: cell.emoji; font { family: "Noto Color Emoji"; pixelSize: Math.round(cell.height * 0.6) } }
         MouseArea { id: over; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: cell.clicked() }
     }
-    readonly property var layouts: ({ IT: [
-        ["Esc", "1 !", "2 \"", "3 £", "4 $", "5 %", "6 &", "7 /", "8 (", "9 )", "0 =", "' ?", "ì ^", "⌫"],
-        ["Tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "è é", "+ *"],
-        ["Caps", "a", "s", "d", "f", "g", "h", "j", "k", "l", "ò ç", "à °", "ù §", "Enter"],
-        ["Shift", "< >", "z", "x", "c", "v", "b", "n", "m", ", ;", ". :", "- _", "↑"],
-        ["Ctrl", "Alt", "@ #", "[ {", "Space", "] }", "€ |", "←", "↓", "→"]
-    ], RU: [
-        ["Esc", "1 !", "2 \"", "3 №", "4 ;", "5 %", "6 :", "7 ?", "8 *", "9 (", "0 )", "- _", "= +", "⌫"],
-        ["Tab", "й", "ц", "у", "к", "е", "н", "г", "ш", "щ", "з", "х", "ъ"],
-        ["Caps", "ф", "ы", "в", "а", "п", "р", "о", "л", "д", "ж", "э", "ё", "Enter"],
-        ["Shift", "я", "ч", "с", "м", "и", "т", "ь", "б", "ю", ". ,", "↑"],
-        ["Ctrl", "Alt", "Space", "←", "↓", "→"]
+    readonly property var layouts: ({ EN: [
+        ["Esc", "1 !", "2 @", "3 #", "4 $", "5 %", "6 ^", "7 &", "8 *", "9 (", "0 )", "- _", "= +", "⌫"],
+        ["Tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[ {", "] }", "\\ |"],
+        ["Caps", "a", "s", "d", "f", "g", "h", "j", "k", "l", "; :", "' \"", "Enter"],
+        ["Shift", "z", "x", "c", "v", "b", "n", "m", ", <", ". >", "/ ?", "↑"],
+        ["Ctrl", "Alt", "` ~", "Space", "←", "↓", "→"]
     ] })
     readonly property var named: ({ "Esc": "Escape", "⌫": "BackSpace", "Tab": "Tab", "Enter": "Return", "↑": "Up", "↓": "Down", "←": "Left", "→": "Right", "Space": "space" })
     readonly property var wide: ({ "Space": 5, "⌫": 1.6, "Tab": 1.5, "Caps": 1.7, "Enter": 1.8, "Shift": 2, "Ctrl": 1.5, "Alt": 1.5 })
@@ -133,10 +127,8 @@ PanelWindow {
         if (key === "Alt") { alt = !alt; return }
         const mods = [ctrl && "ctrl", alt && "alt", shift && (named[key] || ctrl || alt) && "shift"].filter(Boolean)
         const text = named[key] ? "" : label(key)
-        // Ctrl and Alt shortcuts only work when the letter is sent as a key, not as text. A Russian letter
-        // counts as the Latin one in the same place, as on a real keyboard.
-        const letter = "qwertyuiopasdfghjklzxcvbnm"["йцукенгшщзфывапролдячсмить".indexOf(text.toLowerCase())] ?? text
-        const what = named[key] ? ["-k", named[key]] : (ctrl || alt) && /^[a-z0-9]$/i.test(letter) ? ["-k", letter.toLowerCase()] : ["--", text]
+        // Ctrl and Alt shortcuts only work when the letter is sent as a key, not as text.
+        const what = named[key] ? ["-k", named[key]] : (ctrl || alt) && /^[a-z0-9]$/i.test(text) ? ["-k", text.toLowerCase()] : ["--", text]
         const held = []
         for (const m of mods) held.push("-M", m)
         Quickshell.execDetached(["wtype", ...held, ...what])
