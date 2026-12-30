@@ -1,4 +1,4 @@
-# hyprland-dots: Crimson Dusk
+# Crimson Dusk
 
 Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels built in Quickshell.
 
@@ -27,8 +27,8 @@ These are from my own desktop. The download shows the Arch logo instead of the c
 For Arch Linux with Hyprland 0.57 or newer (the settings are in Lua). Read `install.sh` first: it is short.
 
 ```bash
-git clone https://github.com/nikisiim/hyprland-dots.git
-cd hyprland-dots
+git clone https://github.com/nikisiim/crimson-dusk-hyprland.git
+cd crimson-dusk-hyprland
 ./install.sh
 ```
 
