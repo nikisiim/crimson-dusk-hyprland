@@ -13,6 +13,27 @@ Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels buil
 
 These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, and standard app icons. The clock is `tty-clock`, from the AUR.
 
+## Descriptions
+
+- **OS:** Arch Linux
+- **Window Manager:** Hyprland
+- **Bar, panels, notifications:** Quickshell
+- **Launcher:** Quickshell (made for this setup)
+- **Terminal:** Ghostty
+- **Shell:** fish
+- **File Manager:** Thunar
+- **Primary Browser:** Firefox
+- **Code Editor:** VS Code
+- **Music:** Spotify, with cava for the waves
+- **Image Viewer:** imv
+- **Lock screen:** hyprlock
+- **Screenshot Tool:** grim, slurp and hyprpicker
+- **Fonts:** JetBrains Mono (terminal, built into Ghostty), Noto Sans (lock screen), Symbols Nerd Font (icons)
+- **Policykit:** hyprpolkitagent
+- **Wallpaper Utility:** hyprpaper
+
+Firefox, VS Code, Spotify and cava are not installed by `install.sh`.
+
 ## What is in it
 
 - **Side bar and panels** (Quickshell): app launcher, Wi-Fi, Bluetooth, volume, battery, power, calendar, system monitor, Spotify player, notifications with a history that survives a restart
