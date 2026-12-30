@@ -2,15 +2,15 @@
 
 Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels built in Quickshell.
 
-![The desktop](screenshots/2026-12-30_04-00-55-838.png)
+![The desktop](screenshots/01-desktop.png)
 
-![System info, the matrix rain and the file manager](screenshots/2026-12-30_04-00-46-833.png)
+![System info, the matrix rain and the file manager](screenshots/02-terminals-and-files.png)
 
 | | |
 |---|---|
-| ![Firefox, the music player, cava and pipes](screenshots/2026-12-30_04-05-16-043.png) | ![Firefox new tab](screenshots/2026-12-30_04-01-03-139.png) |
-| ![Terminal and music player](screenshots/2026-12-30_04-02-39-276.png) | ![System monitor, cava and pipes](screenshots/2026-12-30_04-06-12-580.png) |
-| ![App launcher](screenshots/2026-12-30_04-11-07-737.png) | ![btop](screenshots/2026-12-30_04-11-50-282.png) |
+| ![Firefox, the music player, cava and pipes](screenshots/03-firefox-and-player.png) | ![Firefox new tab](screenshots/04-firefox-new-tab.png) |
+| ![Terminal and music player](screenshots/05-music-player.png) | ![System monitor, cava and pipes](screenshots/06-system-monitor.png) |
+| ![App launcher](screenshots/07-app-launcher.png) | ![btop](screenshots/08-btop.png) |
 
 These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, standard app icons and its own wallpaper.
 
