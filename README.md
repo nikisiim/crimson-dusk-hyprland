@@ -2,16 +2,17 @@
 
 Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels built in Quickshell.
 
-![Floating windows: system info, clock and music waves](screenshots/floating.png)
+![Firefox, the music player, cava and pipes](screenshots/2026-12-30_04-05-16-043.png)
 
-![Tiled windows: system info, music waves and btop](screenshots/tiled.png)
+![System info, the matrix rain and the file manager](screenshots/2026-12-30_04-00-46-833.png)
 
 | | |
 |---|---|
-| ![File manager](screenshots/files.png) | ![Calendar](screenshots/calendar.png) |
-| ![App launcher](screenshots/launcher.png) | ![On-screen keyboard](screenshots/keyboard.png) |
+| ![The desktop](screenshots/2026-12-30_04-00-55-838.png) | ![Firefox new tab](screenshots/2026-12-30_04-01-03-139.png) |
+| ![Terminal and music player](screenshots/2026-12-30_04-02-39-276.png) | ![System monitor, cava and pipes](screenshots/2026-12-30_04-06-12-580.png) |
+| ![App launcher](screenshots/2026-12-30_04-11-07-737.png) | ![btop](screenshots/2026-12-30_04-11-50-282.png) |
 
-These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, and standard app icons. The clock is `tty-clock`, from the AUR.
+These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, standard app icons and its own wallpaper.
 
 ## Descriptions
 
