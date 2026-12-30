@@ -9,9 +9,8 @@ Navy, cream and red. My Hyprland setup on Arch Linux, with a bar and panels buil
 | | |
 |---|---|
 | ![Firefox, the music player, cava and pipes](screenshots/03-firefox-and-player.png) | ![Firefox new tab](screenshots/04-firefox-new-tab.png) |
-| ![Terminal and music player](screenshots/05-music-player.png) | ![System monitor, cava and pipes](screenshots/06-system-monitor.png) |
-| ![App launcher](screenshots/07-app-launcher.png) | ![btop](screenshots/08-btop.png) |
-| ![Drawing app and calculator](screenshots/09-drawing-and-calculator.png) | |
+| ![System monitor, cava and pipes](screenshots/05-system-monitor.png) | ![App launcher](screenshots/06-app-launcher.png) |
+| ![btop](screenshots/07-btop.png) | ![Drawing app and calculator](screenshots/08-drawing-and-calculator.png) |
 
 These are from my own desktop. The download shows the Arch logo instead of the can in the terminal, standard app icons and its own wallpaper.
 
