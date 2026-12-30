@@ -32,7 +32,7 @@ These are from my own desktop. The download shows the Arch logo instead of the c
 - **Policykit:** hyprpolkitagent
 - **Wallpaper Utility:** hyprpaper
 
-Firefox, VS Code, Spotify and cava are not installed by `install.sh`.
+Firefox, VS Code and Spotify are not installed by `install.sh`.
 
 ## What is in it
 
